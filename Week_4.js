@@ -79,7 +79,7 @@ console.log(beanz.output());
 // call the value in the 3 position of this array and output to console 
 
 let someArray = ["Ishrat", "Is", "Really", "Proud", "Of", "You"]
-console.log(someArray[3]);
+console.log(someArray[2]);
 
 
 // call all values in the array using a loop 
